@@ -34,8 +34,11 @@ Git & GitHub — versionamento e publicação do projeto
 ### 📂 Estrutura do Projeto
 
 ├── 📄 TelecomX_Data.json        # Dataset original
+
 ├── 📄 notebook.ipynb            # Notebook com todo o pipeline de análise
+
 ├── 📄 README.md                 # Documentação do projeto
+
 
 
 ### 📈 Principais Insights
